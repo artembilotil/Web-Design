@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Пробна сторінка Прізвище Ім'я</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- Гіперпосилання-панель з початку документа -->
+  <nav class="top-nav">
+    <a href="#top">Початок</a> |
+    <a href="#head1-visited">Вітаю</a> |
+    <a href="#head1-headings">Приклади заголовків</a> |
+    <a href="#head1-hr">Приклади горизонтальних ліній</a> |
+    <a href="#head1-br">Приклади розривів</a> |
+    <a href="#head1-amp">Амперсант-послідовності</a> |
+    <a href="#head1-format">Форматування</a> |
+    <a href="#head1-lists">Списки</a> |
+    <a href="#head1-links">Гіперпосилання</a> |
+    <a href="#head1-images">Вставка малюнків</a> |
+    <a href="#head1-table">Таблиця</a> |
+    <a href="#bottom">Кінець</a>
+  </nav>
+
+  <!-- Заголовок 1: Ви завітали... -->
+  <h1 id="head1-visited" class="center">Ви завітали на пробну сторінку Білотіла Артема</h1>
+
+  <!-- Заголовок 1: Приклади використання заголовків -->
+  <h1 id="head1-headings" class="center">Приклади використання заголовків</h1>
+
+  <section class="headings-examples">
+    <h2>Приклад заголовку 2-го порядку</h2>
+    <h3>Приклад заголовку 3-го порядку</h3>
+    <h4>Приклад заголовку 4-го порядку</h4>
+    <h5>Приклад заголовку 5-го порядку</h5>
+    <h6>Приклад заголовку 6-го порядку</h6>
+  </section>
+
+  <!-- Горизонтальні лінії -->
+  <h1 id="head1-hr" class="center">Приклади використання горизонтальних лінійок</h1>
+  <section class="hr-examples">
+    <!-- 6 прикладів різної товщини і ширини -->
+    <hr style="height:2px; width:100%;">
+    <hr style="height:4px; width:80%;">
+    <hr style="height:6px; width:60%;">
+    <hr style="height:1px; width:40%;">
+    <hr style="height:8px; width:30%;">
+    <hr style="height:3px; width:50%;">
+  </section>
+
+  <!-- Розриви стрічок -->
+  <h1 id="head1-br" class="center">Приклади використання розривів стрічок</h1>
+  <section class="br-examples">
+    <p>
+      У старому саду тихо падає тінь;<br>
+      Над річкою в'ється ранній туман;<br>
+      Спогад тихий линув через день;<br>
+      І серце пам'яттю зігріте ранком теплим.<br>
+    </p>
+  </section>
+
+  <!-- Амперсант-послідовності -->
+  <h1 id="head1-amp" class="center">Приклади амперсант-послідовностей</h1>
+  <section class="amp-examples">
+    <ul>
+      <li>&amp; — у HTML: <code>&amp;amp;</code></li>
+      <li>&lt; — у HTML: <code>&amp;lt;</code></li>
+      <li>&gt; — у HTML: <code>&amp;gt;</code></li>
+      <li>© — у HTML: <code>&amp;copy;</code></li>
+    </ul>
+  </section>
+
+  <!-- Форматування -->
+  <h1 id="head1-format" class="center">Приклади використання форматувань</h1>
+  <section class="format-examples">
+    <p><strong>Напівжирний;</strong></p>
+    <p><em>Курсив;</em></p>
+    <p><strong><em>Напівжирний курсив.</em></strong></p>
+  </section>
+
+  <!-- Списки -->
+  <h1 id="head1-lists" class="center">Приклади використання списків</h1>
+
+  <h2>Приклад використання ненумерованих списків</h2>
+  <ul>
+    <li>Перший елемент ненумерованого списку;</li>
+    <li>Другий елемент ненумерованого списку;</li>
+    <li>Третій елемент ненумерованого списку;</li>
+    <li>Четвертий елемент ненумерованого списку;</li>
+  </ul>
+
+  <h2>Приклад використання нумерованого списку</h2>
+  <ol>
+    <li>Перший елемент нумерованого списку</li>
+    <li>Другий елемент нумерованого списку</li>
+    <li>Третій елемент нумерованого списку</li>
+    <li>Четвертий елемент нумерованого списку</li>
+  </ol>
+
+  <h2>Приклад використання списків визначень</h2>
+  <dl>
+    <dt>Означення №1</dt>
+    <dd>тут буде текст означення №1</dd>
+
+    <dt>Означення №2</dt>
+    <dd>тут буде текст означення №2</dd>
+
+    <dt>Означення №3</dt>
+    <dd>тут буде текст означення №3</dd>
+
+    <dt>Означення №4</dt>
+    <dd>тут буде текст означення №4</dd>
+  </dl>
+
+  <h2>Приклад вкладених списків</h2>
+  <ol>
+    <li>Овочі:
+      <ol type="a">
+        <li>Огірок;</li>
+        <li>Баклажан;</li>
+        <li>Кабачок.</li>
+      </ol>
+    </li>
+    <li>Фрукти:
+      <ol type="a">
+        <li>Яблуко;</li>
+        <li>Груша;</li>
+        <li>Авокадо.</li>
+      </ol>
+    </li>
+    <li>Ягоди:
+      <ol type="a">
+        <li>Агрус;</li>
+        <li>Малина;</li>
+        <li>Кавун.</li>
+      </ol>
+    </li>
+  </ol>
+
+  <!-- Гіперпосилання -->
+  <h1 id="head1-links" class="center">Приклади використання гіперпосилань</h1>
+  <section class="links-examples">
+    <ul>
+      <li>Гіперпосилання на сторінку Острозької академії:
+        <a href="https://oa.edu.ua" target="_blank" rel="noopener">Острозька академія</a>
+      </li>
+
+      <li>Гіперпосилання на текстовий файл у кореневому каталозі:
+        <a href="sample.txt" target="_blank">Відкрити sample.txt</a>
+      </li>
+
+      <li>Гіперпосилання на початок документу:
+        <a href="#top">Початок документа</a>
+      </li>
+
+      <li>Гіперпосилання на кінець документу:
+        <a href="#bottom">Кінець документа</a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Вставка малюнків -->
+  <h1 id="head1-images" class="center">Приклад використання вставки малюнків</h1>
+  <section class="images-examples">
+    <!-- Зображення герба: змініть ostroh_crest.png на реальний файл або URL -->
+    <a href="https://upload.wikimedia.org/wikipedia/uk/a/a7/Gerbuosa.jpg" target="_blank" title="Перейти на сайт Острозької академії">
+      <img src="D:\с++\Gerb_ОА" alt="Герб Острозької академії" class="crest">
+    </a>
+  </section>
+
+  <!-- Таблиця -->
+  <h1 id="head1-table" class="center">Приклад використання таблиць</h1>
+  <section class="table-examples">
+    <table class="centered-table">
+      <thead>
+        <tr>
+          <th>Список викладачів</th>
+          <th>Список студентів</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="cell-1">
+            <ul>
+              <li>Прус А.</li>
+              <li>Зубенко І.</li>
+              <li>Мельничук О.</li>
+            </ul>
+          </td>
+          <td class="cell-2">
+            <ul>
+              <li>Ковальчук М.</li>
+              <li>Білотіл А.</li>
+              <li>Лісовський Д.</li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <td class="cell-3">
+            <p>Додаткові відомості про викладачів.</p>
+          </td>
+          <td class="cell-4">
+            <p>Додаткові відомості про студентів.</p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Посилання на пошту внизу -->
+  <footer id="bottom" class="center">
+    <p>Якщо бажаєте написати мені — <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" title="клацніть тут, щоб написати мені листа">надішліть листа</a>.</p>
+    <p>© 2025 Білотіл Артем</p>
+  </footer>
+
+</body>
+</html>
+
+
+<style>/* Загальні кольори і шрифти */
+:root{
+  --bg-color: #fffbe6;     /* ваш колір фону */
+  --text-color: #102a43;   /* ваш колір тексту */
+  --link-color: #1a73e8;   /* колір посилань */
+  --link-visited: #7b1fa2; /* колір відвіданого посилання */
+  --link-hover: #d32f2f;   /* колір при наведенні */
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  padding: 1rem 1.2rem 4rem 1.2rem;
+}
+
+/* Навігація зверху */
+.top-nav {
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.95);
+  padding: 0.5rem;
+  z-index: 100;
+  border-bottom: 1px solid #e6e6e6;
+  font-size: 0.95rem;
+}
+
+/* Всі заголовки першого порядку центрувати */
+h1.center {
+  text-align: center;
+  margin: 1.2rem 0;
+  color: var(--text-color);
+}
+
+/* Приклади заголовків */
+.headings-examples h2,
+.headings-examples h3,
+.headings-examples h4,
+.headings-examples h5,
+.headings-examples h6 {
+  margin: 0.6rem 0;
+}
+
+/* Горизонтальні лінії: різні стилі додатково можна змінювати inline або тут */
+.hr-examples hr {
+  margin: 0.6rem 0;
+  border: 0;
+  background: #333;
+}
+
+/* Розриви рядків — стиль параграфа */
+.br-examples p {
+  font-style: italic;
+  max-width: 720px;
+  margin: 0.6rem auto;
+}
+
+/* Амперсант-приклади */
+.amp-examples ul { max-width: 720px; margin: 0.6rem auto; }
+
+/* Форматування */
+.format-examples p { margin: 0.6rem auto; max-width: 720px; }
+
+/* Списки */
+ul, ol { margin: 0.6rem 0 0.6rem 1.2rem; }
+dl { margin: 0.6rem 0; }
+dl dt { font-weight: bold; margin-top: 0.5rem; }
+dl dd { margin-left: 1rem; }
+
+/* Гіперпосилання - кольори */
+a { color: var(--link-color); text-decoration: none; }
+a:visited { color: var(--link-visited); }
+a:hover, a:focus { color: var(--link-hover); text-decoration: underline; }
+
+/* Вставка малюнків */
+.images-examples { text-align: center; margin: 1rem 0; }
+.images-examples .crest {
+  width: 220px;
+  max-width: 45%;
+  height: auto;
+  border: 3px solid #fff;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Таблиця по центру та 50% ширина вікна */
+.table-examples { margin: 1rem 0; text-align: center; }
+.centered-table {
+  margin: 0 auto;
+  width: 50vw; /* 50% від ширини вікна */
+  max-width: 720px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* Оформлення комірок: різні кольори та текст кольори */
+.centered-table th, .centered-table td {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+/* Різні кольори для кожної із 4-х клітин */
+.cell-1 { background: #e3f2fd; color: #0b3d91; }  /* викладачі список */
+.cell-2 { background: #fff3e0; color: #7a3f00; }  /* студенти список */
+.cell-3 { background: #f3e5f5; color: #4a148c; }  /* додаткова інфо */
+.cell-4 { background: #e8f5e9; color: #1b5e20; }  /* додаткова інфо */
+
+/* Підвал центрування */
+footer.center { text-align: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #eaeaea; }
+
+/* Медіа-запит для малих екранів */
+@media (max-width: 720px) {
+  .centered-table { width: 90vw; }
+  .images-examples .crest { width: 180px; }
+  #welcome { padding: 0 1rem; }
+}
+</style>
